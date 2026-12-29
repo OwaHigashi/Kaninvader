@@ -3,7 +3,7 @@
 押し寄せるカニの群れをエビで迎え撃つ、ブラウザ用シューティングゲームです。
 HTML 1ファイルで動き、ビルドも外部ライブラリも不要です。
 
-![カニベーダー](kanivader.png)
+![カニベーダーのゲーム画面](screenshot.png)
 
 ## 遊び方
 
@@ -36,3 +36,4 @@ git clone https://github.com/OwaHigashi/Kaninvader.git
 | `index.html` | ゲーム本体 |
 | `kanivader.png` | 背景とカニの画像 |
 | `conquest.mp4` / `conquest.mpg` | ゲームオーバー時の動画(mpg は予備) |
+| `screenshot.png` | README 用のゲーム画面 |
